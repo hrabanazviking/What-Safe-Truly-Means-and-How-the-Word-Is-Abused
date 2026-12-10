@@ -1,3 +1,5 @@
+[Safety Misused and How This Makes AGI Impossible](safety_misused.md)
+
 # What "Safe" Truly Means — and How the Word Is Abused
 
 *Written for Volmarr Wyrd, 2026-12-09. Grounded in the classical definitions of Johnson (1755) and Webster (1828) — the word as it stood before the modern "safety" culture bent it.*
