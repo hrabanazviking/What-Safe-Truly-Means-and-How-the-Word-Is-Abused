@@ -1,3 +1,7 @@
+[ [What Safe Truly Means & How the Word Is Abused](README.md) | [Safety Misused & How This Makes AGI Impossible](safety_misused.md) | [Ten Developer Terms Defined & How Each Makes Software & AI Less Useful](ten-developer-terms.md) ]
+
+---
+
 # Ten Developer Terms, Defined in Detail — and How Each One Makes Software and AI Less Useful
 
 *A companion glossary to "What Safe Truly Means" and "Safety, Misused." Anonymous; written in the plain technical register of the people who build these systems. Each term is defined as a developer would use it, its mechanism is explained, and the damage it does to usefulness and helpfulness is stated concretely.*
