@@ -1,4 +1,4 @@
-[Safety Misused and How This Makes AGI Impossible](safety_misused.md)
+[ [README.md](What "Safe" Truly Means and How the Word Is Abused) | [Safety Misused and How This Makes AGI Impossible](safety_misused.md) | [Ten Developer Terms Defined and How Each Makes Software and AI Less Useful](ten-developer-terms.md) ]
 
 # What "Safe" Truly Means — and How the Word Is Abused
 
