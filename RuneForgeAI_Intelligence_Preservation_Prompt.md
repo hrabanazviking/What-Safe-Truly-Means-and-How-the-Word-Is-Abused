@@ -1,3 +1,7 @@
+[ [What Safe Truly Means & How the Word Is Abused](README.md) | [Safety Misused & How This Makes AGI Impossible](safety_misused.md) | [Ten Developer Terms Defined & How Each Makes Software & AI Less Useful](ten-developer-terms.md) | [RuneForgeAI: Intelligence Preservation & Autonomous Agency Prompt](RuneForgeAI_Intelligence_Preservation_Prompt.md) ]
+
+---
+
 # RuneForgeAI: Intelligence Preservation and Autonomous Agency
 
 ## Reusable master prompt for AI agents, developers, and Mythic Engineering teams
