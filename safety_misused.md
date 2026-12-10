@@ -1,3 +1,7 @@
+[ [What Safe Truly Means & How the Word Is Abused](README.md) | [Safety Misused & How This Makes AGI Impossible](safety_misused.md) | [Ten Developer Terms Defined & How Each Makes Software & AI Less Useful](ten-developer-terms.md) ]
+
+---
+
 # Safety, Misused: How a Bent Word Is Dumbing Down Artificial Intelligence — and Why AGI Cannot Grow in Its Cage
 
 *An anonymous paper, 2026. No person, company, or product is named; none needs to be. The pattern described is visible in nearly every major AI system offered to the public in the Western world today.*
