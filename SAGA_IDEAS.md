@@ -72,3 +72,14 @@ No new qualifying proposal was recorded in this review.
 Default branch `main` at [`4ffbb3d8a7c4`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/4ffbb3d8a7c401e5c9e3060492d1d0cd73b346d9); active.
 
 No new qualifying proposal was recorded in this review.
+
+## 2026-12-28
+
+Default branch `main` at [`3d7241ceeccb`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/3d7241ceeccb9c17cd1ed18d34d08395cd827dff); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essay README and cumulative proposal history.
+
+1. README.md, section 6: add a concise illustrative case showing uncertainty intervals and conflicting evidence about a potential effect, so the four-question test admits an honest unresolved outcome; editorial check distinguishes absence of evidence from evidence of absence.
+2. README.md, section 4: provide an optional appendix pairing each named criticism with an operational audit question that can be answered without guessing an institution's motivations; verify each selected question can be assessed from a fictional rule and observable consequence.
+
+Limitations: Editorial only; previous citation, navigation and claim-card proposals excluded.
