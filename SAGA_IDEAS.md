@@ -83,3 +83,14 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code essa
 2. README.md, section 4: provide an optional appendix pairing each named criticism with an operational audit question that can be answered without guessing an institution's motivations; verify each selected question can be assessed from a fictional rule and observable consequence.
 
 Limitations: Editorial only; previous citation, navigation and claim-card proposals excluded.
+
+## 2026-12-29
+
+Default branch `main` at [`56010292d247`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/56010292d247070384c6ff70ade7592107379dc9); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code ten-developer-terms.md sections 2, 5, 7; cumulative ledger.
+
+1. ten-developer-terms.md, sections 2 and 5: add a comparison table distinguishing capability calibration from confidence calibration with measurable evidence and an explicit uncertain classification. Test the table against two fictional software predictions with different outcomes.
+2. ten-developer-terms.md, section 7: quantify the stated utility concept with a balanced fictional evaluation design reporting both false refusals and false acceptances rather than one aggregate accuracy score; review that denominators and unresolved labels are visible.
+
+Limitations: Editorial clarification only; no code or policy modification.
