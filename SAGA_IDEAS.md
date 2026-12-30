@@ -94,3 +94,20 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code ten-
 2. ten-developer-terms.md, section 7: quantify the stated utility concept with a balanced fictional evaluation design reporting both false refusals and false acceptances rather than one aggregate accuracy score; review that denominators and unresolved labels are visible.
 
 Limitations: Editorial clarification only; no code or policy modification.
+
+
+## 2026-12-30
+
+Default branch `main` at [`180a04e91f78`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/180a04e91f78c267c3dd13c22eb66d1863b9903c); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code editorial review: safety_misused.md, RuneForgeAI_Intelligence_Preservation_Prompt.md; cumulative SAGA_IDEAS.md including Dec 29.
+
+1. **RuneForgeAI_Intelligence_Preservation_Prompt.md Section 8** — Add an explicit evaluator disagreement/abstention category and require report of adjudicator coverage in benchmark results.
+   - Payoff: Keeps uncertain benchmark judgments distinct from failures.
+   - Check: Work two fictional decisions with opposing evaluator labels through the rubric.
+2. **RuneForgeAI_Intelligence_Preservation_Prompt.md Section 6** — Document telemetry data minimization by recording categorical outcome and timing rather than raw prompt where possible.
+   - Payoff: Reduces unnecessary content retention while preserving diagnostic metrics.
+   - Check: Review fictional event examples for representation of outcome without original prompt.
+
+Coverage note: Editorial proposals only, no code present; fewer than ten to avoid padding.
+
