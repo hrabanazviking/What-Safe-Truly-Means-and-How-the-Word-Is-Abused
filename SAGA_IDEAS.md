@@ -111,3 +111,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code edit
 
 Coverage note: Editorial proposals only, no code present; fewer than ten to avoid padding.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`0cd893b05d0b`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/0cd893b05d0bde45fd40cd4365e8620d5f24c4fb); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md section 5** — Add an optional note that different descriptions may apply simultaneously rather than forcing exactly one label.
+   - Payoff: Clarifies terminology table without changing essay claims.
+   - Check: Fictional case involving both policy and financial risk.
+2. **README.md section 6** — Add a worked case where reversibility changes the cost of competing choices, recording it as separate from the probability estimate.
+   - Payoff: Allows comparison of temporary versus permanent consequences.
+   - Check: Two hypothetical same-probability loss events differing in recovery time.
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
