@@ -127,3 +127,16 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Two hypothetical same-probability loss events differing in recovery time.
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`59f8c3966d01`](https://github.com/hrabanazviking/What-Safe-Truly-Means-and-How-the-Word-Is-Abused/tree/59f8c3966d01b5e502c633c5320762ee96c3f54f); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md section 6** — Baseline comparison: Add fictional comparison specifying ordinary baseline risk alongside an intervention and uncertainty in each, without altering author's claims.
+   - Payoff: Distinguishes incremental effects from background conditions.
+   - Check: Review hypothetical operation with equal total risk under two scenarios..
+
+Coverage note: 1 qualifying public proposals; bounded sample, no code changes or tests executed.
